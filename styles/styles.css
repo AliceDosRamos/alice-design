@@ -1,0 +1,92 @@
+/* ---------------BODY----------------------- */
+
+/* --------EMBED CODE FONT----------- */
+@import url('https://fonts.googleapis.com/css2?family=Passions+Conflict&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+/* --------------CROISSANT ONE FONT------------- */
+@import url('https://fonts.googleapis.com/css2?family=Croissant+One&display=swap');
+
+/* font-family: "Ubuntu", sans-serif; */
+/* font-family: "Croissant One", serif; */
+
+body{
+    font-family: "Ubuntu", sans-serif;
+    background: url("../img/FondoAliceDesign.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* ------------------HEADER----------------- */
+
+header{
+    background-color: #DEF2F9;
+}
+
+h1, h2, h3{
+    font-family: "Croissant One", serif;
+}
+
+h1{
+    font-family: "Ubuntu", sans-serif;
+    color: #0070BA;
+    background-color: #F7DED2;
+    font-size: 43px;
+    text-align: center;
+}
+
+h2{
+    color: #EEAC88;
+    background-color: #0070BA;
+    font-size: 23px;
+    text-align: center;
+}
+
+header nav ul li a{
+    text-decoration: none;
+    color: #023d5e;
+    font-size: 19px;
+}
+
+/* ---------------MAIN -------------------- */ 
+
+.colorAzul{
+    color: #DEF2F9;
+}
+
+.colorFondo{
+    background-color: #023d5e;
+}
+
+.colorAzulOscuro{
+    color: #023d5e;
+    background-color: #DEF2F9;
+}
+
+.colorRosaClaro{
+    color: #F7DED2;
+}
+
+
+/* --------------FOOTER--------------------*/
+
+h3{
+    color: #023d5e;
+    background-color: #EEAC88;
+    font-size: 23px;
+}
+
+li{
+    list-style: none;
+}
+
+
+footer div ul li a{
+    text-decoration: none;
+    color: #023d5e;
+    font-size: 19px;
+}
+
+
+
+
+
